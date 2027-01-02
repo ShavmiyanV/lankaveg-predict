@@ -1,0 +1,9 @@
+Feature,Importance
+retail_price_lag_1,92.61428263829859
+week_number,4.2100199934492535
+vegetable_type,1.3388051076523662
+usd_exchange_rate_lag_1,0.651912539324754
+rain_sum_lag_1,0.5460316456832436
+mean_apparent_temperature_lag_1,0.35616511746397933
+lanka_auto_diesel_price_lag_1,0.2827829581278297
+retail_market,0.0
