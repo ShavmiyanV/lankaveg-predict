@@ -1,0 +1,9 @@
+{
+    "depth": 4,
+    "learning_rate": 0.03,
+    "l2_leaf_reg": 8,
+    "iterations": 239,
+    "random_seed": 42,
+    "loss_function": "RMSE",
+    "eval_metric": "MAE"
+}
