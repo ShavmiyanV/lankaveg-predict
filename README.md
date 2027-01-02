@@ -28,3 +28,13 @@ Dataset license: CC BY 4.0.
 ## Project Status
 
 Initial project setup and dataset investigation.
+
+## Published Dataset
+
+- [Cleaned Dataset](data/processed/cleaned_vegetable_prices.csv)
+- [Model-Ready Dataset](data/processed/model_dataset.csv)
+- [Dataset Card](data/DATA_CARD.md)
+
+The original dataset is licensed under CC BY 4.0.
+See the dataset card for attribution, preprocessing,
+feature engineering and dataset limitations.
